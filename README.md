@@ -71,7 +71,6 @@ The notebook reads the hosted models' saved answers from `results/`, so these st
 | [variants/](variants) | The follow-up on what the hosted model is asked: development set, held-out run, saved answers. |
 | [app.py](app.py) | Gradio app that screens a JSON tool list or a skill file. |
 | [results/](results) | Result tables as CSV, saved scores and figures. |
-| [slides.pdf](slides.pdf), [slides.pptx](slides.pptx) | Project slides. |
 
 ## Limits
 
