@@ -42,8 +42,6 @@ The score is one of four controls and does not decide alone. Section 10 of the n
 
 ## Try it
 
-Live app: <https://connector-gate.colab.duke.edu>. It runs on a university virtual machine reserved for one semester, with no uptime guarantee, and may be offline later.
-
 To run locally you need [uv](https://docs.astral.sh/uv/) and Python 3.12 or later. Run the steps in order, since each one reads the files the previous one wrote.
 
 ```sh
@@ -57,7 +55,7 @@ uv run jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor
 uv run app.py
 ```
 
-The notebook reads the hosted models' saved answers from `results/`, so these steps need no API key. With `TYPESAFE_API_KEY` or `GEMINI_API_KEY` set, the app also scores with Jev 1.14 or Gemini Decision 1 and sends every screened text to that provider. Scoring with the hosted models again, the container build and the deployment are in [AGENTS.md › Reproduce](AGENTS.md#reproduce).
+The notebook reads the hosted models' saved answers from `results/`, so these steps need no API key. With `TYPESAFE_API_KEY` or `GEMINI_API_KEY` set, the app also scores with Jev 1.14 or Gemini Decision 1 and sends every screened text to that provider. Scoring with the hosted models again and the container build are in [AGENTS.md › Reproduce](AGENTS.md#reproduce).
 
 ## Repository layout
 
